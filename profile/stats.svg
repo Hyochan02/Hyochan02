@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">진효찬&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 0, Total Commits  (last year) : 3022, Total PRs: 358, Total Issues: 236, Contributed to (last year): 7</desc>
+        <desc id="descId">Total Stars Earned: 0, Total Commits  (last year) : 3037, Total PRs: 358, Total Issues: 236, Contributed to (last year): 7</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 93.36098889918473;
+        stroke-dashoffset: 93.36059696320683;
       }
     }
   
